@@ -3,7 +3,7 @@ on: [push]
 
 
 jobs:
-  builod: 
+  build: 
   runs-on: ubuntu-latest
     steps:
     - name: Checkout Code
