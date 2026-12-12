@@ -1,9 +1,10 @@
 name: Build AdZap APK
 on: [push]
 
+
 jobs:
-  build:
-    runs-on: ubuntu-latest
+  builod: 
+  runs-on: ubuntu-latest
     steps:
     - name: Checkout Code
       uses: actions/checkout@v4
